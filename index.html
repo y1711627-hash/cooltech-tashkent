@@ -2,8 +2,10 @@
 <html lang="uz">
 <head>
 <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>COOL TECH</title>
 <style>
+/* ---------- Base (desktop) styles — unchanged ---------- */
 body {
  background: #07111f;
  color: white;
@@ -20,34 +22,6 @@ button {
  border: none;
  border-radius: 10px;
 }
-</style>
-</head>
-<body>
-<h1>❄️ COOL TECH</h1>
-<h2>Salqinlik biz bilan!</h2>
-<p>Toshkent shaharda konditsioner o‘rnatish,
-ta'mirlash va tozalash xizmatlari.</p>
-<button>Biz bilan bog‘laning</button>
-</body>
-</html>
-<a class="btn" href="tel:+998990571591">
-<a class="btn" href="https://t.me/+998990571591">
-Telegram orqali yozish
-</a>
-<p>📞 +998 99 057 15 91</p>
-<h2>Bizning xizmatlar</h2>
-<div class="card">
-<div style="margin:25px auto;">
-  <div style="font-size:90px;">❄️</div>
-  <h1>COOL TECH</h1>
-  <p>Professional konditsioner xizmatlari</p>
-</div>
-<h3>❄️ COOL TECH</h3>
-<h2>Konditsioner xizmatlari</h2>
-<p>O‘rnatish • Ta'mirlash • Tozalash</p>
-<p>📍 Toshkent shahar</p>
-</div>
-<style>
 .service-card {
   background: #10243d;
   border: 1px solid #168bff;
@@ -60,7 +34,92 @@ Telegram orqali yozish
 .service-card h3 {
   color: #42a5ff;
 }
+.phone-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* ---------- Fluid media and overflow safety (all screen sizes) ---------- */
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+img, video, iframe, embed, object, svg, canvas {
+  max-width: 100%;
+}
+img, video {
+  height: auto;
+}
+body {
+  overflow-wrap: break-word;
+}
+
+/* ---------- Phones and small tablets ---------- */
+@media (max-width: 768px) {
+  html, body {
+    overflow-x: hidden;
+  }
+  body {
+    margin: 0;
+    padding: 48px 16px 24px;
+    font-size: 16px;
+    line-height: 1.5;
+  }
+  h1 { font-size: clamp(30px, 9vw, 45px); }
+  h2 { font-size: clamp(22px, 6vw, 28px); }
+  h3 { font-size: 20px; }
+  p { font-size: 18px; }
+  .hero-icon { font-size: 72px !important; }
+
+  /* Tap targets: at least 44 × 44px */
+  a, button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+  button {
+    font-size: 16px;
+  }
+  .btn,
+  .phone-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 8px 14px;
+    font-size: 18px;
+  }
+  .service-card {
+    padding: 18px 16px;
+  }
+}
 </style>
+</head>
+<body>
+<h1>❄️ COOL TECH</h1>
+<h2>Salqinlik biz bilan!</h2>
+<p>Toshkent shaharda konditsioner o‘rnatish,
+ta'mirlash va tozalash xizmatlari.</p>
+<button>Biz bilan bog‘laning</button>
+
+<a class="btn" href="https://t.me/+998990571591">
+Telegram orqali yozish
+</a>
+<p>📞 <a class="phone-link" href="tel:+998990571591">+998 99 057 15 91</a></p>
+<h2>Bizning xizmatlar</h2>
+<div class="card">
+<div style="margin:25px auto;">
+  <div class="hero-icon" style="font-size:90px;">❄️</div>
+  <h1>COOL TECH</h1>
+  <p>Professional konditsioner xizmatlari</p>
+</div>
+<h3>❄️ COOL TECH</h3>
+<h2>Konditsioner xizmatlari</h2>
+<p>O‘rnatish • Ta'mirlash • Tozalash</p>
+<p>📍 Toshkent shahar</p>
+</div>
+
 <section class="service-card">
   <h2>Biz haqimizda</h2>
   <p>COOL TECH — Toshkent shahrida konditsioner o‘rnatish, ta’mirlash va tozalash xizmatlarini taklif qiladi.</p>
@@ -76,7 +135,7 @@ Telegram orqali yozish
 <div style="text-align:center; margin:25px;">
   <img src="logo.png" alt="COOL TECH" width="280">
 </div>
-</body>
+
 <div class="service-card">
   <h3>❄️ Konditsioner o‘rnatish</h3>
   <p>Toshkent shahri bo‘ylab sifatli o‘rnatish xizmati.</p>
@@ -91,4 +150,5 @@ Telegram orqali yozish
   <h3>🧼 Konditsioner tozalash</h3>
   <p>Toza havo uchun professional xizmat.</p>
 </div>
+</body>
 </html>
